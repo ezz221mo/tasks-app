@@ -1,0 +1,6 @@
+{
+  "name": "Tasks",
+  "description": "A clean single-page task list app for Release v12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
